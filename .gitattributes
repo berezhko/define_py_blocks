@@ -1,0 +1,3 @@
+# Сохранять файлы AutoLISP в репозитории в UTF-8,
+# но в рабочей директории кодировать их в CP1251
+*.lsp    text working-tree-encoding=CP1251
